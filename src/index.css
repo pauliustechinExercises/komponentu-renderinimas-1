@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+input{
+  padding: 0.5rem;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  background-color: #fff;
+}
+
